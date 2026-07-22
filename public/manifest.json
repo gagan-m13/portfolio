@@ -1,0 +1,15 @@
+{
+  "short_name": "Gagan Portfolio",
+  "name": "Gagan | Full Stack Web Developer",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#090D16",
+  "theme_color": "#090D16",
+  "display": "standalone"
+}
